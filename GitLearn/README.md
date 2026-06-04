@@ -1,5 +1,5 @@
 # Hello, World!
 
-# Ola, jose!
+## Ola, Jose!
 
-# Meow meow, Meow!
+## Meow meow, Meow!
