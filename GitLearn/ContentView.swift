@@ -17,6 +17,7 @@ struct ContentView: View {
             Text("Selamat pagi meow")
             Text("Nawrrrr")
             Text("Hola, world!")
+            Text("Gelud kita boi😩")
         }
         .padding()
     }
